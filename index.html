@@ -381,6 +381,17 @@
   .basis th:first-child,.basis td:first-child{text-align:left}
   .basis thead th{color:var(--sub);font-weight:650}
   .basis a{text-decoration:none;border-bottom:1px solid #cfe3dc}
+  /* 전체 계산기 모음(허브) 링크 */
+  .hub-link{
+    display:flex;align-items:center;justify-content:center;gap:8px;
+    margin:20px 0 0;min-height:50px;border-radius:14px;padding:0 14px;
+    background:linear-gradient(150deg,#0d2a4a 0%,#155e9c 100%);color:#fff;
+    text-decoration:none;font-size:14.5px;font-weight:800;letter-spacing:-.02em;
+    box-shadow:0 10px 22px -14px rgba(13,42,74,.75);
+  }
+  .hub-link b{color:#ffcf7a}
+  .hub-link .arw{color:#ffb020;font-weight:700}
+  .hub-link:active{transform:translateY(1px)}
   footer.note{text-align:center;font-size:11px;color:#8ba39d;line-height:1.6;letter-spacing:-.01em;margin:18px 4px 0}
 
   .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
@@ -727,6 +738,8 @@
     </ul>
     <p style="margin:8px 0 0;color:var(--sub)">2026년 귀속 경비율은 2027년 4월 이후 국세청 고시로 새로 정해집니다. 그때까지는 최신 고시인 2025년 귀속 비율로 계산하며, 실제 신고 때는 홈택스 ‘기준·단순경비율 조회’에서 본인 업종코드의 그해 비율을 확인하세요.</p>
   </section>
+
+  <a class="hub-link" href="https://smartpick-calc.pages.dev/">🧮 전체 계산기 모음 <b>5종</b> 보기 <span class="arw" aria-hidden="true">→</span></a>
 
   <footer class="note">
     2026년 귀속 세법 기준 참고용 추정입니다. 실제 세액은 다른 소득·공제·감면에 따라 달라질 수 있어요.<br>최종 확인은 국세청(126) 또는 세무 전문가에게.<br><a href="https://smartmoneykr.tistory.com" target="_blank" rel="noopener">스마트머니 절세노트</a>

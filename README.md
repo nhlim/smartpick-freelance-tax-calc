@@ -45,3 +45,14 @@ git add -A && git commit -m "..." && git push origin main
 ```
 
 Cloudflare Pages 프로젝트 `smartpick-freelance-tax-calc`가 GitHub 저장소와 연결되어 있어 push하면 자동 재배포됩니다.
+
+## 홍보 쇼츠 (4호, 2026-11-29)
+
+| 플랫폼 | 링크 | 설정 |
+|---|---|---|
+| YouTube Shorts | https://youtube.com/shorts/OXruM8ZEsxM | 공개 / AI 사용 예 / 설명란에 계산기 링크·해시태그 |
+| 네이버 클립 | https://naver.me/F05dkUEd | 전체 공개 / 경제 > 재테크 / AI 활용 ON |
+
+- 영상: `downloads/shorts_freelance_tax_20261129.mp4` (26.8초, 1080×1920) · 제작 기록 `work/shorts4/upload_metadata.md`
+- 영상에 쓴 수치: 연 수입 3,000만 원 → 단순경비율 64.1% → 기납부 3.3% 99만 원 − 결정세액 53만 원 = **약 45만 원 환급**(455,180원, 실효세율 1.8%). 단순경비율 요건은 직전 연도 3,600만 원(인적용역 940)·신고연도 7,500만 원 미만.
+- 쇼츠 설명에는 "실제 환급액은 소득·공제에 따라 다르다"는 고지와 "2026년 귀속" 기준을 함께 적었다.
